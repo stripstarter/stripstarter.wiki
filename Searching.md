@@ -17,3 +17,7 @@ I wrote a rake task to locally sync soulmate/redis with our database:
 It'll just flush Redis and call `#load_into_soulmate` on all our searchable models.  Likewise, I wrote a capistrano script to do the same on production:
 
 `bundle exec cap ss:soulmate:reset`
+
+###### Other notes
+
+The endpoints must respond to JSON GET requests.  Their response should not have a root node, which `#to_json` won't do on the search results, but I added `root: false` to the controller action just to be safe.
