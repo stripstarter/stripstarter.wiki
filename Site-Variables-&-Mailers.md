@@ -15,3 +15,7 @@ On the production server, we have a file called `config/site_production.yml` whi
 ### Mailers
 
 We're using [Sidekiq](https://github.com/mperham/sidekiq) to delay our emails.  That means you need to have Sidekiq up and running to process the asynchronous email delivery.  In a new terminal window, simply do `bundle exec sidekiq` in the app directory to spawn up a Sidekiq process.
+
+If you try to deliver mail on development and don't put a gmail username/password into `config/site.yml`, you'll get the following error:
+
+`ArgumentError: SMTP-AUTH requested but missing user name`
