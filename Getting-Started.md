@@ -4,7 +4,7 @@ Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/
 
 ##### To start, you will need:
 
-[Ruby and rubygems](https://gorails.com/setup/) <- quick install
+[Ruby](https://gorails.com/setup/) <- quick install
 
 ##### Installation
 
