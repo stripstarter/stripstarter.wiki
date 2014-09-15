@@ -24,7 +24,6 @@ and then do:
 ```bash
 host:user> $pubkey=$( cat ~/.ssh/id_rsa.pub )
 host:user> ssh vagrant@10.11.12.13 "echo $pubkey >> /home/vagrant/.ssh/authorized_keys"
-vagrant@10.11.12.13's password:
 # password is 'vagrant'
 ```
 
