@@ -8,7 +8,7 @@ Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/
 
 ## Optional add-ons
 
-# SSH config
+###### SSH config
 To use `ssh vagrant` from anywhere, add this to your `~/.ssh/config` file:
 
 ```bash
