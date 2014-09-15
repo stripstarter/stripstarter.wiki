@@ -26,6 +26,7 @@ sudo echo '10.11.12.13 local.stripstarter.org' > /etc/hosts
 # if you're on linux
 echo '10.11.12.13 local.stripstarter.org' | sudo tee --append /etc/hosts > /dev/null
 export PATH="/opt/chefdk/bin:$PATH"
+apt-get install nfs-kernel-server # linux only
 vagrant up # This will take a while (only the first time)
 ```
 
