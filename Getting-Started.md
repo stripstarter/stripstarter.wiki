@@ -3,7 +3,22 @@
 Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/stripstarter/wiki/Vagrant) to keep all developers on the same page.  Follow these steps to get up and running.  The only thing that should take a bit is downloading the virtual box image (~10-20 minutes).
 
 ```bash
-#instruction
+mkdir ~/Sites
+cd ~/Sites
+git clone http://github.com/stripstarter/stripstarter.git
+cd stripstarter/
+cp config/secrets.yml.example config/secrets.yml
+cp config/database.yml.example config/database.yml
+gem install vagrant
+gem install berkshelf
+vagrant plugin install vagrant-berkshelf
+vagrant plugin install vagrant-omnibus
+berks install
+sudo echo '10.11.12.13 local.stripstarter.org' > /etc/hosts
+vagrant up # This will take a while only the very first time
+vagrant ssh
+# From within vagrant:
+bundle install
 ```
 
 ## Optional add-ons
