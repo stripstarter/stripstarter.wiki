@@ -14,7 +14,8 @@ git clone http://github.com/stripstarter/stripstarter.git # Recommended path is 
 cd stripstarter
 cp config/secrets.yml.example config/secrets.yml
 cp config/database.yml.example config/database.yml
-#Install vagrant from https://www.vagrantup.com/downloads
+#Install virtualbox; `sudo apt-get install virtualbox` or from https://www.virtualbox.org/wiki/Downloads
+#Install vagrant; `sudo apt-get install vagrant` or from https://www.vagrantup.com/downloads
 gem install berkshelf
 vagrant plugin install vagrant-berkshelf
 vagrant plugin install vagrant-omnibus
