@@ -4,9 +4,9 @@ Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/
 
 ##### To start, you will need:
 
-[Ruby](https://gorails.com/setup/) <- quick install
-Install virtualbox; `sudo apt-get install virtualbox` or from [this site](https://www.virtualbox.org/wiki/Downloads)
-Install vagrant; `sudo apt-get install vagrant` or from [this site](https://www.vagrantup.com/downloads)
+1.  [Ruby](https://gorails.com/setup/) <- quick install
+2.  Install virtualbox; `sudo apt-get install virtualbox` or from [this site](https://www.virtualbox.org/wiki/Downloads)
+3.  Install vagrant; `sudo apt-get install vagrant` or from [this site](https://www.vagrantup.com/downloads)
 
 ##### Installation
 
