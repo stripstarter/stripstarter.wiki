@@ -5,6 +5,8 @@ Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/
 ##### To start, you will need:
 
 [Ruby](https://gorails.com/setup/) <- quick install
+Install virtualbox; `sudo apt-get install virtualbox` or from [this site](https://www.virtualbox.org/wiki/Downloads)
+Install vagrant; `sudo apt-get install vagrant` or from [this site](https://www.vagrantup.com/downloads)
 
 ##### Installation
 
@@ -14,8 +16,6 @@ git clone http://github.com/stripstarter/stripstarter.git # Recommended path is 
 cd stripstarter
 cp config/secrets.yml.example config/secrets.yml
 cp config/database.yml.example config/database.yml
-#Install virtualbox; `sudo apt-get install virtualbox` or from https://www.virtualbox.org/wiki/Downloads
-#Install vagrant; `sudo apt-get install vagrant` or from https://www.vagrantup.com/downloads
 gem install berkshelf
 vagrant plugin install vagrant-berkshelf
 vagrant plugin install vagrant-omnibus
