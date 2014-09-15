@@ -4,7 +4,7 @@ Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/
 
 ##### To start, you will need:
 
-* Ruby, rubygems and git
+[Ruby and rubygems](https://gorails.com/setup/)
 
 ##### Installation
 
@@ -14,7 +14,7 @@ git clone http://github.com/stripstarter/stripstarter.git # Recommended path is 
 cd stripstarter
 cp config/secrets.yml.example config/secrets.yml
 cp config/database.yml.example config/database.yml
-gem install vagrant
+[Install vagrant](https://www.vagrantup.com/downloads)
 gem install berkshelf
 vagrant plugin install vagrant-berkshelf
 vagrant plugin install vagrant-omnibus
