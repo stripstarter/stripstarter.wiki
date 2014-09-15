@@ -12,8 +12,20 @@ Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/
 To use `ssh vagrant` from anywhere, add this to your `~/.ssh/config` file:
 
 ```bash
-host vagrant
-    hostname 10.11.12.13
-    username vagrant
-    port 22
+Host vagrant
+    Hostname 10.11.12.13
+    User vagrant
+    Port 22
+    IdentityFile ~/.ssh/id_rsa.pub
 ```
+
+and then do:
+
+```bash
+host:user> $pubkey=$( cat ~/.ssh/id_rsa.pub )
+host:user> ssh vagrant@10.11.12.13 "echo $pubkey >> /home/vagrant/.ssh/authorized_keys"
+vagrant@10.11.12.13's password:
+# password is 'vagrant'
+```
+
+Now you can ssh into vagrant without a password from anywhere with `ssh vagrant`
