@@ -2,11 +2,16 @@
 
 Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/stripstarter/wiki/Vagrant) to keep all developers on the same page.  Follow these steps to get up and running.  The only thing that should take a bit is downloading the virtual box image (~10-20 minutes).
 
+##### To start, you will need:
+
+* Ruby, rubygems and git
+
+##### Installation
+
 ```bash
-mkdir ~/Sites
-cd ~/Sites
-git clone http://github.com/stripstarter/stripstarter.git
-cd stripstarter/
+git clone http://github.com/stripstarter/stripstarter.git # Recommended path is ~/Sites/stripstarter
+# If you put it elsewhere, you'll need to change the the `config.synced_folder` line in `Vagrantfile`
+cd stripstarter
 cp config/secrets.yml.example config/secrets.yml
 cp config/database.yml.example config/database.yml
 gem install vagrant
@@ -15,13 +20,20 @@ vagrant plugin install vagrant-berkshelf
 vagrant plugin install vagrant-omnibus
 berks install
 sudo echo '10.11.12.13 local.stripstarter.org' > /etc/hosts
-vagrant up # This will take a while only the very first time
-vagrant ssh
-# From within vagrant:
-bundle install
+vagrant up # This will take a while (only the first time)
 ```
 
-## Optional add-ons
+That's it!  You're up and running.
+
+##### To start the server
+```bash
+vagrant ssh
+bundle exec rails s
+```
+
+Go to `local.stripstarter.org` in your browser.  Profit.
+
+## Additional devops (optional)
 
 ###### SSH config
 To use `ssh vagrant` from anywhere, add this to your `~/.ssh/config` file:
