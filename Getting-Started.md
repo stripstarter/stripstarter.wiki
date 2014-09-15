@@ -49,9 +49,9 @@ Host vagrant
 and then do:
 
 ```bash
-host:user> $pubkey=$( cat ~/.ssh/id_rsa.pub )
-host:user> ssh vagrant@10.11.12.13 "echo $pubkey >> /home/vagrant/.ssh/authorized_keys"
+$pubkey=$( cat ~/.ssh/id_rsa.pub )
+ssh vagrant@10.11.12.13 "echo $pubkey >> /home/vagrant/.ssh/authorized_keys"
 # password is 'vagrant'
 ```
 
-Now you can ssh into vagrant without a password from anywhere with `ssh vagrant`
+Now you can ssh into vagrant from anywhere with `ssh vagrant`.  Unfortunately, you'll have to do this every time you do `vagrant destroy`. 
