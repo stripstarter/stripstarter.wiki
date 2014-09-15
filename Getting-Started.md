@@ -20,7 +20,10 @@ gem install berkshelf
 vagrant plugin install vagrant-berkshelf
 vagrant plugin install vagrant-omnibus
 berks install
+# mac
 sudo echo '10.11.12.13 local.stripstarter.org' > /etc/hosts
+# linux
+echo '10.11.12.13 local.stripstarter.org' | sudo tee --append /etc/hosts > /dev/null
 vagrant up # This will take a while (only the first time)
 ```
 
