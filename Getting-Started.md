@@ -49,7 +49,7 @@ Host vagrant
 and then do:
 
 ```bash
-$pubkey=$( cat ~/.ssh/id_rsa.pub )
+pubkey=$( cat ~/.ssh/id_rsa.pub )
 ssh vagrant@10.11.12.13 "echo $pubkey >> /home/vagrant/.ssh/authorized_keys"
 # password is 'vagrant'
 ```
