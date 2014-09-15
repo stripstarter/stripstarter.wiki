@@ -55,3 +55,11 @@ ssh vagrant@10.11.12.13 "echo $pubkey >> /home/vagrant/.ssh/authorized_keys"
 ```
 
 Now you can ssh into vagrant from anywhere with `ssh vagrant`.  Unfortunately, you'll have to do this every time you do `vagrant destroy`. 
+
+##### Shortcuts
+
+So many shortcuts.
+
+```bash
+./shortcuts.sh
+```
