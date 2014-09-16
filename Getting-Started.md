@@ -5,7 +5,9 @@ Welcome to Stripstarter!  We're using [vagrant](https://github.com/stripstarter/
 ##### To start, you will need:
 
 1.  [Ruby](https://gorails.com/setup/) <- quick install
-2.  Virtualbox: `sudo apt-get install virtualbox` or from [this site](https://www.virtualbox.org/wiki/Downloads)
+2.  Virtualbox: 
+  Debian/Ubuntu: `sudo apt-get install virtualbox`
+  Mac: [this site](https://www.virtualbox.org/wiki/Downloads)
 3.  [Chefdk](http://downloads.getchef.com/chef-dk/)
 4.  [Vagrant](https://www.vagrantup.com/downloads)
 
