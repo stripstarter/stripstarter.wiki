@@ -7,3 +7,7 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 1.  Change root password.
 2.  Edit /etc/ssh/sshd_config to accept SSH over port 1138 and set `PermitRootLogin no` & `AllowUsers stripstarter`.  Restart with `sudo service ssh reload`
 3.  Add stripstarter user: `useradd -m stripstarter`; set password: `passwd stripstarter`
+4.  Add stripstarter user to sudoers file: `sudo adduser stripstarter sudo`
+5.  Add ssh public key to ~/.ssh/authorized_keys
+6.  [Add Postgres](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04)
+7.  [Add RVM, Ruby, and Rails](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-14-04-using-rvm)
