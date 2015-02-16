@@ -32,6 +32,7 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 1.  `createdb stripstarter`
 2.  `sudo nano /etc/postgresql/9.3/main/pg_hba.conf` and change 'peer' to 'md5'
 3.  `sudo /etc/init.d/postgresql reload`
+4.  IN postgres, `ALTER USER postgres WITH PASSWORD '<newpassword>';`
 
 ### Locally
 1.  `bundle exec cap deploy:setup`
