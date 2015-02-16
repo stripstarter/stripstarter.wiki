@@ -28,6 +28,9 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 7.  [install redis](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis)
 8.  ...do local stuff...
 9.  `cd /var/www/stripstarter.org/current; bundle install`
+10.  `sudo service nginx restart`
+11.  `gem install jekyll`; `gem install rails` - WTF
+12.  `sudo apt-get install nodejs`
 
 ##### as `postgres`
 1.  `createdb stripstarter`
