@@ -25,8 +25,9 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 4.  Add the secrets.yml, database.yml, site_production.yml, unicorn_init.sh, and nginx.conf files to the shared/config directory; `chmod +x` the unicorn file
 5.  `cd /var/www && git clone git@github.com:stripstarter/blog.git`
 6.  `gem install god`; `gem install sidekiq`
-7.  ...do local stuff...
-8.  `cd /var/www/stripstarter.org/current; bundle install`
+7.  [install redis](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis)
+8.  ...do local stuff...
+9.  `cd /var/www/stripstarter.org/current; bundle install`
 
 ##### as `postgres`
 1.  `createdb stripstarter`
