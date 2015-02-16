@@ -15,7 +15,7 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 9.  Install Rails as deploy (???) - i.e. repeat step 7.  Add `deploy` user to sudoers
 10.  [Install nginx](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)
 11.  Make `/var/www` directory and give it to deploy: `chown -R deploy:deploy /var/www`
-12.  Add SSH key to github repo:  `ssh-keygen -t rsa -C "stripstarter@gmail.com"` and put it in the Github settings under the stripstarter account
+12.  As `deploy` user, generate an ssh key:  `ssh-keygen -t rsa -C "stripstarter@gmail.com"` and put it in the Github settings under the stripstarter account.  Then authenticate with `ssh -T git@github.com`
 
 ### Locally
 1.  `bundle exec cap deploy:setup`
