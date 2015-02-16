@@ -22,7 +22,13 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 1.  Install RVM like above.  Install ruby 2.1.2
 2.  Generate an ssh key:  `ssh-keygen -t rsa -C "stripstarter@gmail.com"` and put it in the Github settings under the stripstarter account.  Then authenticate with `ssh -T git@github.com`
 3.  `sudo apt-get install libpq-dev`
-4.  Add the secrets.yml, database.yml, site_production.yml, unicorn.sh, and nginx.conf files to the shared/config directory; `chmod +x` the unicorn file
+4.  Add the secrets.yml, database.yml, site_production.yml, unicorn_init.sh, and nginx.conf files to the shared/config directory; `chmod +x` the unicorn file
+5.  `cd /var/www && git clone git@github.com:stripstarter/blog.git`
+6.  `gem install god`; `gem install sidekiq`
+7.  ...do local stuff...
+8.  `cd /var/www/stripstarter.org/current; bundle install`
 
 ### Locally
 1.  `bundle exec cap deploy:setup`
+2.  `bundle exec cap ss:blog:start`
+3.  `bundle exec cap deploy`
