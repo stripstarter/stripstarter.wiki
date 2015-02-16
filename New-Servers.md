@@ -28,6 +28,11 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 7.  ...do local stuff...
 8.  `cd /var/www/stripstarter.org/current; bundle install`
 
+##### as `postgres`
+1.  `createdb stripstarter`
+2.  `sudo nano /etc/postgresql/9.3/main/pg_hba.conf` and change 'peer' to 'md5'
+3.  `sudo /etc/init.d/postgresql reload`
+
 ### Locally
 1.  `bundle exec cap deploy:setup`
 2.  `bundle exec cap ss:blog:start`
