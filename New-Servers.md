@@ -8,7 +8,7 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 2.  Edit /etc/ssh/sshd_config to accept SSH over port 1138 and set `PermitRootLogin no` & `AllowUsers stripstarter deploy`.  Restart with `sudo service ssh reload`
 3.  Add stripstarter user: `useradd -m stripstarter`; set password: `passwd stripstarter`
 4.  Add stripstarter user to sudoers file: `sudo adduser stripstarter sudo`
-5.  Add ssh public key to ~/.ssh/authorized_keys
+5.  Add ssh public key to ~/.ssh/authorized_keys and set default shell to bash.
 6.  [Add Postgres](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04)
 7.  [Add RVM, Ruby, and Rails](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-14-04-using-rvm)
-8.  Add user `deploy` and set password.  Add SSH key to authorized keys.
+8.  Add user `deploy` and set password.  Add SSH key to authorized keys and set default shell to bash.
