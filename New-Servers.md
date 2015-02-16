@@ -4,19 +4,24 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 1.  Register new droplet with DigitalOcean.  Update DNS/Zone files on gandi.net(stripstarter.us) and webhero.com(stripstarter.org) with new IP address.
 
 ### On server
+##### As `root`
 1.  Change root password.
 2.  Edit /etc/ssh/sshd_config to accept SSH over port 1138 and set `PermitRootLogin no` & `AllowUsers stripstarter deploy`.  Restart with `sudo service ssh reload`
 3.  Add stripstarter user: `useradd -m stripstarter`; set password: `passwd stripstarter`
 4.  Add stripstarter user to sudoers file: `sudo adduser stripstarter sudo`
-5.  Add ssh public key to ~/.ssh/authorized_keys and set default shell to bash.
-6.  [Add Postgres](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04)
-7.  [Add RVM, Ruby, and Rails](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-14-04-using-rvm)
-8.  Add user `deploy` and set password.  Add SSH key to authorized keys and set default shell to bash.
-9.  Install Rails as deploy (???) - i.e. repeat step 7.  Add `deploy` user to sudoers
-10.  [Install nginx](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)
-11.  Make `/var/www` directory and give it to deploy: `chown -R deploy:deploy /var/www`
-12.  As `deploy` user, generate an ssh key:  `ssh-keygen -t rsa -C "stripstarter@gmail.com"` and put it in the Github settings under the stripstarter account.  Then authenticate with `ssh -T git@github.com`
-13.  As `deploy` user (and possibly `stripstarter`?): `sudo apt-get install libpq-dev`
+5.  Add user `deploy` and set password.  Add SSH key to authorized keys and set default shell to bash.   Add `deploy` user to sudoers
+6.  Make `/var/www` directory and give it to deploy: `chown -R deploy:deploy /var/www`
+
+##### As `stripstarter`
+1.  Add ssh public key to ~/.ssh/authorized_keys and set default shell to bash.
+2.  [Add Postgres](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04)
+3.  [Add RVM, Ruby, and Rails](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-14-04-using-rvm)
+4.  [Install nginx](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)
+
+##### As `deploy`
+1.  Install RVM like above.  Install ruby 2.1.2
+2.  Generate an ssh key:  `ssh-keygen -t rsa -C "stripstarter@gmail.com"` and put it in the Github settings under the stripstarter account.  Then authenticate with `ssh -T git@github.com`
+3.  `sudo apt-get install libpq-dev`
 
 ### Locally
 1.  `bundle exec cap deploy:setup`
