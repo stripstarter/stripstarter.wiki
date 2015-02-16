@@ -13,3 +13,5 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 7.  [Add RVM, Ruby, and Rails](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-14-04-using-rvm)
 8.  Add user `deploy` and set password.  Add SSH key to authorized keys and set default shell to bash.
 9.  Install Rails as deploy (???) - i.e. repeat step 7.  Add `deploy` user to sudoers
+10.  [Install nginx](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)
+11.  Make `/var/www` directory and give it to deploy: `chown -R deploy:deploy /var/www`
