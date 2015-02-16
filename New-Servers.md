@@ -12,3 +12,4 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 6.  [Add Postgres](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04)
 7.  [Add RVM, Ruby, and Rails](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-ubuntu-14-04-using-rvm)
 8.  Add user `deploy` and set password.  Add SSH key to authorized keys and set default shell to bash.
+9.  Install Rails as deploy (???) - i.e. repeat step 7
