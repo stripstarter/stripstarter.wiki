@@ -30,9 +30,13 @@ Since chef only currently works to provision a Vagrant machine, I still need to 
 
 ##### as `postgres`
 1.  `createdb stripstarter`
-2.  `sudo nano /etc/postgresql/9.3/main/pg_hba.conf` and change 'peer' to 'md5'
+2.  `sudo nano /etc/postgresql/9.3/main/pg_hba.conf` and change 'peer' to 'trust'
 3.  `sudo /etc/init.d/postgresql reload`
 4.  IN postgres, `ALTER USER postgres WITH PASSWORD '<newpassword>';`
+
+##### Back to `deploy`
+1.  `RAILS_ENV=production bundle exec rake db:migrate`
+2.  `RAILS_ENV=production bundle exec rake db:seed`
 
 ### Locally
 1.  `bundle exec cap deploy:setup`
